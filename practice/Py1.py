@@ -1,0 +1,8 @@
+name=str (input ("enter your name") )
+age=int (input ("enter your age") )
+address=str(input ("enter your address"))
+mobno=int (input ("enter your mob number"))
+print ("my name is", name)
+print ("I am ", age, "years old")
+print ("i live at", address)
+print ("contact me on", mobno)
